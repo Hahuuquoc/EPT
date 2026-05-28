@@ -1,0 +1,1178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EPT Listening Practice Full</title>
+<style>
+body {
+    font-family: Arial;
+    background: #eef2f7;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    color: #c0392b;
+}
+
+.question-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.option {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ecf0f1;
+    text-align: left;
+    font-size: 14px;
+}
+
+.option:hover {
+    background: #d6eaf8;
+}
+
+.correct {
+    background: #27ae60 !important;
+    color: white;
+}
+
+.wrong {
+    background: #e74c3c !important;
+    color: white;
+}
+
+.result {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+audio {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.score-box {
+    position: sticky;
+    top: 10px;
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>EPT LISTENING PRACTICE TEST 1</h1>
+
+<div class="score-box">
+Điểm: <span id="score">0</span> / 60
+</div>
+
+<p><b>Hướng dẫn:</b> Nghe audio và chọn đáp án. Hệ thống sẽ báo đúng/sai ngay để giúp bạn nhớ đáp án.</p>
+
+<audio controls>
+    <source src="Practice Test 1.mp3" type="audio/mpeg">
+</audio>
+
+
+    <!-- 41 -->
+<div class="question-card">
+    <h3>41. Who sent the package?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(41, 'A', 'D', this)">
+    A. Mr. Ozawa.
+    </button>
+
+    <button class="option" onclick="checkAnswer(41, 'B', 'D', this)">
+    B. Ms. Jones.
+    </button>
+
+    <button class="option" onclick="checkAnswer(41, 'C', 'D', this)">
+    C. Mr. Ozawa's boss.
+    </button>
+
+    <button class="option" onclick="checkAnswer(41, 'D', 'D', this)">
+    D. Mr. Ozawa's secretary.
+    </button>
+    </div>
+    <div id="result-41" class="result"></div>
+</div>
+
+<!-- 42 -->
+<div class="question-card">
+    <h3>42. When is the meeting with Ms. Jones?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(42, 'A', 'D', this)">
+    A. Right now.
+    </button>
+
+    <button class="option" onclick="checkAnswer(42, 'B', 'D', this)">
+    B. This morning.
+    </button>
+
+    <button class="option" onclick="checkAnswer(42, 'C', 'D', this)">
+    C. Tonight.
+    </button>
+
+    <button class="option" onclick="checkAnswer(42, 'D', 'D', this)">
+    D. Tomorrow.
+    </button>
+    </div>
+    <div id="result-42" class="result"></div>
+</div>
+
+<!-- 43 -->
+<div class="question-card">
+    <h3>43. Where is Mr. Ozawa now?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(43, 'A', 'A', this)">
+    A. At lunch.
+    </button>
+
+    <button class="option" onclick="checkAnswer(43, 'B', 'A', this)">
+    B. At his desk.
+    </button>
+
+    <button class="option" onclick="checkAnswer(43, 'C', 'A', this)">
+    C. In a meeting.
+    </button>
+
+    <button class="option" onclick="checkAnswer(43, 'D', 'A', this)">
+    D. In the mailroom.
+    </button>
+    </div>
+    <div id="result-43" class="result"></div>
+</div>
+
+<!-- 44 -->
+<div class="question-card">
+    <h3>44. Where are the speakers?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(44, 'A', 'D', this)">
+    A. At home.
+    </button>
+
+    <button class="option" onclick="checkAnswer(44, 'B', 'D', this)">
+    B. At a bank.
+    </button>
+
+    <button class="option" onclick="checkAnswer(44, 'C', 'D', this)">
+    C. At the office.
+    </button>
+
+    <button class="option" onclick="checkAnswer(44, 'D', 'D', this)">
+    D. At a restaurant.
+    </button>
+    </div>
+    <div id="result-44" class="result"></div>
+</div>
+
+<!-- 45 -->
+<div class="question-card">
+    <h3>45. What will the woman do?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(45, 'A', 'B', this)">
+    A. Buy a card.
+    </button>
+
+    <button class="option" onclick="checkAnswer(45, 'B', 'B', this)">
+    B. Pay the bill.
+    </button>
+
+    <button class="option" onclick="checkAnswer(45, 'C', 'B', this)">
+    C. Play a game.
+    </button>
+
+    <button class="option" onclick="checkAnswer(45, 'D', 'B', this)">
+    D. Cook a meal.
+    </button>
+    </div>
+    <div id="result-45" class="result"></div>
+</div>
+
+<!-- 46 -->
+<div class="question-card">
+    <h3>46. What will the man give the woman?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(46, 'A', 'A', this)">
+    A. Some money.
+    </button>
+
+    <button class="option" onclick="checkAnswer(46, 'B', 'A', this)">
+    B. Some letters.
+    </button>
+
+    <button class="option" onclick="checkAnswer(46, 'C', 'A', this)">
+    C. A wallet.
+    </button>
+
+    <button class="option" onclick="checkAnswer(46, 'D', 'A', this)">
+    D. A meal.
+    </button>
+    </div>
+    <div id="result-46" class="result"></div>
+</div>
+
+<!-- 47 -->
+<div class="question-card">
+    <h3>47. How many people will eat dinner?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(47, 'A', 'B', this)">
+    A. Two.
+    </button>
+
+    <button class="option" onclick="checkAnswer(47, 'B', 'B', this)">
+    B. Three.
+    </button>
+
+    <button class="option" onclick="checkAnswer(47, 'C', 'B', this)">
+    C. Eight.
+    </button>
+
+    <button class="option" onclick="checkAnswer(47, 'D', 'B', this)">
+    D. Nine.
+    </button>
+    </div>
+    <div id="result-47" class="result"></div>
+</div>
+
+<!-- 48 -->
+<div class="question-card">
+    <h3>48. What time will they eat dinner?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(48, 'A', 'C', this)">
+    A. 8:30.
+    </button>
+
+    <button class="option" onclick="checkAnswer(48, 'B', 'C', this)">
+    B. 8:45.
+    </button>
+
+    <button class="option" onclick="checkAnswer(48, 'C', 'C', this)">
+    C. 9:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(48, 'D', 'C', this)">
+    D. 10:00.
+    </button>
+    </div>
+    <div id="result-48" class="result"></div>
+</div>
+
+<!-- 49 -->
+<div class="question-card">
+    <h3>49. What will they do before dinner?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(49, 'A', 'C', this)">
+    A. Visit the kitchen.
+    </button>
+
+    <button class="option" onclick="checkAnswer(49, 'B', 'C', this)">
+    B. Look for a table.
+    </button>
+
+    <button class="option" onclick="checkAnswer(49, 'C', 'C', this)">
+    C. Sit in the bar.
+    </button>
+
+    <button class="option" onclick="checkAnswer(49, 'D', 'C', this)">
+    D. Fix the car.
+    </button>
+    </div>
+    <div id="result-49" class="result"></div>
+</div>
+
+<!-- 50 -->
+<div class="question-card">
+    <h3>50. What are the speakers discussing?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(50, 'A', 'C', this)">
+    A. Washing the windows.
+    </button>
+
+    <button class="option" onclick="checkAnswer(50, 'B', 'C', this)">
+    B. Buying new chairs.
+    </button>
+
+    <button class="option" onclick="checkAnswer(50, 'C', 'C', this)">
+    C. Painting the room.
+    </button>
+
+    <button class="option" onclick="checkAnswer(50, 'D', 'C', this)">
+    D. Cleaning the rug.
+    </button>
+    </div>
+    <div id="result-50" class="result"></div>
+</div>
+
+    <!-- 51 -->
+<div class="question-card">
+    <h3>51. What color is the rug?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(51, 'A', 'D', this)">
+    A. Green.
+    </button>
+
+    <button class="option" onclick="checkAnswer(51, 'B', 'D', this)">
+    B. White.
+    </button>
+
+    <button class="option" onclick="checkAnswer(51, 'C', 'D', this)">
+    C. Yellow.
+    </button>
+
+    <button class="option" onclick="checkAnswer(51, 'D', 'D', this)">
+    D. Blue.
+    </button>
+    </div>
+    <div id="result-51" class="result"></div>
+</div>
+
+<!-- 52 -->
+<div class="question-card">
+    <h3>52. When will they start work on the project?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(52, 'A', 'C', this)">
+    A. Tonight.
+    </button>
+
+    <button class="option" onclick="checkAnswer(52, 'B', 'C', this)">
+    B. Tomorrow.
+    </button>
+
+    <button class="option" onclick="checkAnswer(52, 'C', 'C', this)">
+    C. On Friday.
+    </button>
+
+    <button class="option" onclick="checkAnswer(52, 'D', 'C', this)">
+    D. Next week.
+    </button>
+    </div>
+    <div id="result-52" class="result"></div>
+</div>
+
+<!-- 53 -->
+<div class="question-card">
+    <h3>53. Why did Jim miss the meeting?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(53, 'A', 'B', this)">
+    A. He was feeling sick.
+    </button>
+
+    <button class="option" onclick="checkAnswer(53, 'B', 'B', this)">
+    B. He had to type a memo.
+    </button>
+
+    <button class="option" onclick="checkAnswer(53, 'C', 'B', this)">
+    C. He left his watch at home.
+    </button>
+
+    <button class="option" onclick="checkAnswer(53, 'D', 'B', this)">
+    D. The copy machine didn't work.
+    </button>
+    </div>
+    <div id="result-53" class="result"></div>
+</div>
+
+<!-- 54 -->
+<div class="question-card">
+    <h3>54. What time was the meeting?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(54, 'A', 'A', this)">
+    A. 3:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(54, 'B', 'A', this)">
+    B. 4:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(54, 'C', 'A', this)">
+    C. 6:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(54, 'D', 'A', this)">
+    D. 8:00.
+    </button>
+    </div>
+    <div id="result-54" class="result"></div>
+</div>
+
+<!-- 55 -->
+<div class="question-card">
+    <h3>55. Why does the man have to hurry?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(55, 'A', 'D', this)">
+    A. The meeting starts soon.
+    </button>
+
+    <button class="option" onclick="checkAnswer(55, 'B', 'D', this)">
+    B. He has to mail a letter.
+    </button>
+
+    <button class="option" onclick="checkAnswer(55, 'C', 'D', this)">
+    C. It's starting to rain.
+    </button>
+
+    <button class="option" onclick="checkAnswer(55, 'D', 'D', this)">
+    D. He has to catch a train.
+    </button>
+    </div>
+    <div id="result-55" class="result"></div>
+</div>
+
+<!-- 56 -->
+<div class="question-card">
+    <h3>56. Where will the speakers go to work?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(56, 'A', 'A', this)">
+    A. The conference room.
+    </button>
+
+    <button class="option" onclick="checkAnswer(56, 'B', 'A', this)">
+    B. The business office.
+    </button>
+
+    <button class="option" onclick="checkAnswer(56, 'C', 'A', this)">
+    C. The elevator.
+    </button>
+
+    <button class="option" onclick="checkAnswer(56, 'D', 'A', this)">
+    D. Their desks.
+    </button>
+    </div>
+    <div id="result-56" class="result"></div>
+</div>
+
+<!-- 57 -->
+<div class="question-card">
+    <h3>57. What will they take with them?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(57, 'A', 'C', this)">
+    A. Pens.
+    </button>
+
+    <button class="option" onclick="checkAnswer(57, 'B', 'C', this)">
+    B. Notepads.
+    </button>
+
+    <button class="option" onclick="checkAnswer(57, 'C', 'C', this)">
+    C. A Computer.
+    </button>
+
+    <button class="option" onclick="checkAnswer(57, 'D', 'C', this)">
+    D. Computer paper.
+    </button>
+    </div>
+    <div id="result-57" class="result"></div>
+</div>
+
+<!-- 58 -->
+<div class="question-card">
+    <h3>58. What kind of work are they doing?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(58, 'A', 'D', this)">
+    A. Ordering office supplies.
+    </button>
+
+    <button class="option" onclick="checkAnswer(58, 'B', 'D', this)">
+    B. Planning a conference.
+    </button>
+
+    <button class="option" onclick="checkAnswer(58, 'C', 'D', this)">
+    C. Fixing a computer.
+    </button>
+
+    <button class="option" onclick="checkAnswer(58, 'D', 'D', this)">
+    D. Writing a report.
+    </button>
+    </div>
+    <div id="result-58" class="result"></div>
+</div>
+
+<!-- 59 -->
+<div class="question-card">
+    <h3>59. Who will be in the office tomorrow?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(59, 'A', 'B', this)">
+    A. Sam.
+    </button>
+
+    <button class="option" onclick="checkAnswer(59, 'B', 'B', this)">
+    B. Sam's boss.
+    </button>
+
+    <button class="option" onclick="checkAnswer(59, 'C', 'B', this)">
+    C. Sam's friend.
+    </button>
+
+    <button class="option" onclick="checkAnswer(59, 'D', 'B', this)">
+    D. Sam's assistant.
+    </button>
+    </div>
+    <div id="result-59" class="result"></div>
+</div>
+
+<!-- 60 -->
+<div class="question-card">
+    <h3>60. What does the woman want help with?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(60, 'A', 'C', this)">
+    A. Cooking lunch.
+    </button>
+
+    <button class="option" onclick="checkAnswer(60, 'B', 'C', this)">
+    B. Finding a book.
+    </button>
+
+    <button class="option" onclick="checkAnswer(60, 'C', 'C', this)">
+    C. Going over accounts.
+    </button>
+
+    <button class="option" onclick="checkAnswer(60, 'D', 'C', this)">
+    D. Planning a conference.
+    </button>
+    </div>
+    <div id="result-60" class="result"></div>
+</div>
+
+    <!-- 61 -->
+<div class="question-card">
+    <h3>61. When will the woman go to the office?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(61, 'A', 'B', this)">
+    A. After work.
+    </button>
+
+    <button class="option" onclick="checkAnswer(61, 'B', 'B', this)">
+    B. After lunch.
+    </button>
+
+    <button class="option" onclick="checkAnswer(61, 'C', 'B', this)">
+    C. Before lunch.
+    </button>
+
+    <button class="option" onclick="checkAnswer(61, 'D', 'B', this)">
+    D. At dinner time.
+    </button>
+    </div>
+    <div id="result-61" class="result"></div>
+</div>
+
+<!-- 62 -->
+<div class="question-card">
+    <h3>62. What does the man want to buy?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(62, 'A', 'D', this)">
+    A. A fax machine.
+    </button>
+
+    <button class="option" onclick="checkAnswer(62, 'B', 'D', this)">
+    B. A newspaper.
+    </button>
+
+    <button class="option" onclick="checkAnswer(62, 'C', 'D', this)">
+    C. A telephone.
+    </button>
+
+    <button class="option" onclick="checkAnswer(62, 'D', 'D', this)">
+    D. A briefcase.
+    </button>
+    </div>
+    <div id="result-62" class="result"></div>
+</div>
+
+<!-- 63 -->
+<div class="question-card">
+    <h3>63. How much is the sale?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(63, 'A', 'B', this)">
+    A. 10 percent off.
+    </button>
+
+    <button class="option" onclick="checkAnswer(63, 'B', 'B', this)">
+    B. 15 percent off.
+    </button>
+
+    <button class="option" onclick="checkAnswer(63, 'C', 'B', this)">
+    C. 20 percent off.
+    </button>
+
+    <button class="option" onclick="checkAnswer(63, 'D', 'B', this)">
+    D. 50 percent off.
+    </button>
+    </div>
+    <div id="result-63" class="result"></div>
+</div>
+
+<!-- 64 -->
+<div class="question-card">
+    <h3>64. When does the sale end?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(64, 'A', 'C', this)">
+    A. Today.
+    </button>
+
+    <button class="option" onclick="checkAnswer(64, 'B', 'C', this)">
+    B. Tomorrow.
+    </button>
+
+    <button class="option" onclick="checkAnswer(64, 'C', 'C', this)">
+    C. On Saturday.
+    </button>
+
+    <button class="option" onclick="checkAnswer(64, 'D', 'C', this)">
+    D. Next week.
+    </button>
+    </div>
+    <div id="result-64" class="result"></div>
+</div>
+
+<!-- 65 -->
+<div class="question-card">
+    <h3>65. What is broken?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(65, 'A', 'B', this)">
+    A. The air conditioner.
+    </button>
+
+    <button class="option" onclick="checkAnswer(65, 'B', 'B', this)">
+    B. The photocopier.
+    </button>
+
+    <button class="option" onclick="checkAnswer(65, 'C', 'B', this)">
+    C. The telephone.
+    </button>
+
+    <button class="option" onclick="checkAnswer(65, 'D', 'B', this)">
+    D. The light.
+    </button>
+    </div>
+    <div id="result-65" class="result"></div>
+</div>
+
+<!-- 66 -->
+<div class="question-card">
+    <h3>66. When will the repair person arrive?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(66, 'A', 'A', this)">
+    A. At noon.
+    </button>
+
+    <button class="option" onclick="checkAnswer(66, 'B', 'A', this)">
+    B. Next week.
+    </button>
+
+    <button class="option" onclick="checkAnswer(66, 'C', 'A', this)">
+    C. Right away.
+    </button>
+
+    <button class="option" onclick="checkAnswer(66, 'D', 'A', this)">
+    D. This afternoon.
+    </button>
+    </div>
+    <div id="result-66" class="result"></div>
+</div>
+
+<!-- 67 -->
+<div class="question-card">
+    <h3>67. What will the man do while he is waiting?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(67, 'A', 'B', this)">
+    A. Eat a meal.
+    </button>
+
+    <button class="option" onclick="checkAnswer(67, 'B', 'B', this)">
+    B. Read e-mail.
+    </button>
+
+    <button class="option" onclick="checkAnswer(67, 'C', 'B', this)">
+    C. Write a report.
+    </button>
+
+    <button class="option" onclick="checkAnswer(67, 'D', 'B', this)">
+    D. Make a phone call.
+    </button>
+    </div>
+    <div id="result-67" class="result"></div>
+</div>
+
+<!-- 68 -->
+<div class="question-card">
+    <h3>68. Why can't the man meet with the woman this week?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(68, 'A', 'C', this)">
+    A. He has to meet with another person.
+    </button>
+
+    <button class="option" onclick="checkAnswer(68, 'B', 'C', this)">
+    B. He needs to rest this week.
+    </button>
+
+    <button class="option" onclick="checkAnswer(68, 'C', 'C', this)">
+    C. He'll be away on a trip.
+    </button>
+
+    <button class="option" onclick="checkAnswer(68, 'D', 'C', this)">
+    D. His office won't be open.
+    </button>
+    </div>
+    <div id="result-68" class="result"></div>
+</div>
+
+<!-- 69 -->
+<div class="question-card">
+    <h3>69. What does the woman want to discuss?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(69, 'A', 'A', this)">
+    A. Conference plans.
+    </button>
+
+    <button class="option" onclick="checkAnswer(69, 'B', 'A', this)">
+    B. A letter.
+    </button>
+
+    <button class="option" onclick="checkAnswer(69, 'C', 'A', this)">
+    C. Money.
+    </button>
+
+    <button class="option" onclick="checkAnswer(69, 'D', 'A', this)">
+    D. A class.
+    </button>
+    </div>
+    <div id="result-69" class="result"></div>
+</div>
+
+<!-- 70 -->
+<div class="question-card">
+    <h3>70. What time will the woman be at the man's office?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(70, 'A', 'D', this)">
+    A. 9:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(70, 'B', 'D', this)">
+    B. 10:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(70, 'C', 'D', this)">
+    C. 11:00.
+    </button>
+
+    <button class="option" onclick="checkAnswer(70, 'D', 'D', this)">
+    D. 1:00.
+    </button>
+    </div>
+    <div id="result-70" class="result"></div>
+</div>
+
+   <!-- 86 -->
+<div class="question-card">
+    <h3>86. What are the tickets for?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(86, 'A', 'C', this)">
+    A. A city bus tour.
+    </button>
+
+    <button class="option" onclick="checkAnswer(86, 'B', 'C', this)">
+    B. A theater.
+    </button>
+
+    <button class="option" onclick="checkAnswer(86, 'C', 'C', this)">
+    C. A sports event.
+    </button>
+
+    <button class="option" onclick="checkAnswer(86, 'D', 'C', this)">
+    D. An awards ceremony.
+    </button>
+    </div>
+    <div id="result-86" class="result"></div>
+</div>
+
+<!-- 87 -->
+<div class="question-card">
+    <h3>87. Where can you get tickets?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(87, 'A', 'B', this)">
+    A. At the stadium.
+    </button>
+
+    <button class="option" onclick="checkAnswer(87, 'B', 'B', this)">
+    B. At the front desk.
+    </button>
+
+    <button class="option" onclick="checkAnswer(87, 'C', 'B', this)">
+    C. At the bus station.
+    </button>
+
+    <button class="option" onclick="checkAnswer(87, 'D', 'B', this)">
+    D. At the ticket counter.
+    </button>
+    </div>
+    <div id="result-87" class="result"></div>
+</div>
+
+<!-- 88 -->
+<div class="question-card">
+    <h3>88. What time will the bus leave?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(88, 'A', 'B', this)">
+    A. 3:00 in the morning.
+    </button>
+
+    <button class="option" onclick="checkAnswer(88, 'B', 'B', this)">
+    B. 6:00 in the morning.
+    </button>
+
+    <button class="option" onclick="checkAnswer(88, 'C', 'B', this)">
+    C. 3:00 in the afternoon.
+    </button>
+
+    <button class="option" onclick="checkAnswer(88, 'D', 'B', this)">
+    D. 6:00 in the evening.
+    </button>
+    </div>
+    <div id="result-88" class="result"></div>
+</div>
+
+<!-- 89 -->
+<div class="question-card">
+    <h3>89. What is Ms. Park's book about?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(89, 'A', 'C', this)">
+    A. Public speaking.
+    </button>
+
+    <button class="option" onclick="checkAnswer(89, 'B', 'C', this)">
+    B. Sports.
+    </button>
+
+    <button class="option" onclick="checkAnswer(89, 'C', 'C', this)">
+    C. Making money.
+    </button>
+
+    <button class="option" onclick="checkAnswer(89, 'D', 'C', this)">
+    D. Retail business.
+    </button>
+    </div>
+    <div id="result-89" class="result"></div>
+</div>
+
+<!-- 90 -->
+<div class="question-card">
+    <h3>90. What will Ms. Park do?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(90, 'A', 'C', this)">
+    A. Introduce someone.
+    </button>
+
+    <button class="option" onclick="checkAnswer(90, 'B', 'C', this)">
+    B. Receive an award.
+    </button>
+
+    <button class="option" onclick="checkAnswer(90, 'C', 'C', this)">
+    C. Read from her book.
+    </button>
+
+    <button class="option" onclick="checkAnswer(90, 'D', 'C', this)">
+    D. Make copies of the book.
+    </button>
+    </div>
+    <div id="result-90" class="result"></div>
+</div>
+
+<!-- 91 -->
+<div class="question-card">
+    <h3>91. What can you do at the back of the auditorium?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(91, 'A', 'A', this)">
+    A. Buy a book.
+    </button>
+
+    <button class="option" onclick="checkAnswer(91, 'B', 'A', this)">
+    B. Read some signs.
+    </button>
+
+    <button class="option" onclick="checkAnswer(91, 'C', 'A', this)">
+    C. Play a game.
+    </button>
+
+    <button class="option" onclick="checkAnswer(91, 'D', 'A', this)">
+    D. Answer questions.
+    </button>
+    </div>
+    <div id="result-91" class="result"></div>
+</div>
+
+<!-- 92 -->
+<div class="question-card">
+    <h3>92. Who is Pamela Jones?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(92, 'A', 'D', this)">
+    A. A telephone operator.
+    </button>
+
+    <button class="option" onclick="checkAnswer(92, 'B', 'D', this)">
+    B. A scientist.
+    </button>
+
+    <button class="option" onclick="checkAnswer(92, 'C', 'D', this)">
+    C. An assistant.
+    </button>
+
+    <button class="option" onclick="checkAnswer(92, 'D', 'D', this)">
+    D. A newspaper reporter.
+    </button>
+    </div>
+    <div id="result-92" class="result"></div>
+</div>
+
+<!-- 93 -->
+<div class="question-card">
+    <h3>93. Why can't she answer the telephone right now?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(93, 'A', 'A', this)">
+    A. She's at a conference.
+    </button>
+
+    <button class="option" onclick="checkAnswer(93, 'B', 'A', this)">
+    B. She's talking to someone else.
+    </button>
+
+    <button class="option" onclick="checkAnswer(93, 'C', 'A', this)">
+    C. She's reading the newspaper.
+    </button>
+
+    <button class="option" onclick="checkAnswer(93, 'D', 'A', this)">
+    D. She's working on a story.
+    </button>
+    </div>
+    <div id="result-93" class="result"></div>
+</div>
+
+<!-- 94 -->
+<div class="question-card">
+    <h3>94. What should you do if you want to leave a message?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(94, 'A', 'C', this)">
+    A. Talk to Ms. Jones's assistant.
+    </button>
+
+    <button class="option" onclick="checkAnswer(94, 'B', 'C', this)">
+    B. Call the main switchboard.
+    </button>
+
+    <button class="option" onclick="checkAnswer(94, 'C', 'C', this)">
+    C. Stay on the line.
+    </button>
+
+    <button class="option" onclick="checkAnswer(94, 'D', 'C', this)">
+    D. Send a message by e-mail.
+    </button>
+    </div>
+    <div id="result-94" class="result"></div>
+</div>
+
+<!-- 95 -->
+<div class="question-card">
+    <h3>95. Which flight will arrive on time?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(95, 'A', 'B', this)">
+    A. The flight from Hong Kong.
+    </button>
+
+    <button class="option" onclick="checkAnswer(95, 'B', 'B', this)">
+    B. The flight from Sydney.
+    </button>
+
+    <button class="option" onclick="checkAnswer(95, 'C', 'B', this)">
+    C. The flight from London.
+    </button>
+
+    <button class="option" onclick="checkAnswer(95, 'D', 'B', this)">
+    D. The flight from Paris.
+    </button>
+    </div>
+    <div id="result-95" class="result"></div>
+</div>
+
+<!-- 96 -->
+<div class="question-card">
+    <h3>96. Why was a flight canceled?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(96, 'A', 'B', this)">
+    A. Because of rain in London.
+    </button>
+
+    <button class="option" onclick="checkAnswer(96, 'B', 'B', this)">
+    B. Because of a blizzard in Paris.
+    </button>
+
+    <button class="option" onclick="checkAnswer(96, 'C', 'B', this)">
+    C. Because no tickets were sold.
+    </button>
+
+    <button class="option" onclick="checkAnswer(96, 'D', 'B', this)">
+    D. Because the schedule changed.
+    </button>
+    </div>
+    <div id="result-96" class="result"></div>
+</div>
+
+<!-- 97 -->
+<div class="question-card">
+    <h3>97. When does the special sale end?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(97, 'A', 'C', this)">
+    A. This evening.
+    </button>
+
+    <button class="option" onclick="checkAnswer(97, 'B', 'C', this)">
+    B. On the weekend.
+    </button>
+
+    <button class="option" onclick="checkAnswer(97, 'C', 'C', this)">
+    C. Next week.
+    </button>
+
+    <button class="option" onclick="checkAnswer(97, 'D', 'C', this)">
+    D. Next month.
+    </button>
+    </div>
+    <div id="result-97" class="result"></div>
+</div>
+
+<!-- 98 -->
+<div class="question-card">
+    <h3>98. How many shows will the theater have today?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(98, 'A', 'D', this)">
+    A. One.
+    </button>
+
+    <button class="option" onclick="checkAnswer(98, 'B', 'D', this)">
+    B. Two.
+    </button>
+
+    <button class="option" onclick="checkAnswer(98, 'C', 'D', this)">
+    C. Three.
+    </button>
+
+    <button class="option" onclick="checkAnswer(98, 'D', 'D', this)">
+    D. Five.
+    </button>
+    </div>
+    <div id="result-98" class="result"></div>
+</div>
+
+<!-- 99 -->
+<div class="question-card">
+    <h3>99. What is half price?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(99, 'A', 'C', this)">
+    A. The midnight show.
+    </button>
+
+    <button class="option" onclick="checkAnswer(99, 'B', 'C', this)">
+    B. Tickets for people younger than 18.
+    </button>
+
+    <button class="option" onclick="checkAnswer(99, 'C', 'C', this)">
+    C. Shows before five o'clock.
+    </button>
+
+    <button class="option" onclick="checkAnswer(99, 'D', 'C', this)">
+    D. Snacks sold in the lobby.
+    </button>
+    </div>
+    <div id="result-99" class="result"></div>
+</div>
+
+<!-- 100 -->
+<div class="question-card">
+    <h3>100. What is not allowed inside the theater?</h3>
+    <div class="options">
+    <button class="option" onclick="checkAnswer(100, 'A', 'D', this)">
+    A. Popcorn.
+    </button>
+
+    <button class="option" onclick="checkAnswer(100, 'B', 'D', this)">
+    B. Drinks.
+    </button>
+
+    <button class="option" onclick="checkAnswer(100, 'C', 'D', this)">
+    C. Any snack.
+    </button>
+
+    <button class="option" onclick="checkAnswer(100, 'D', 'D', this)">
+    D. Outside food
+    </button>
+    </div>
+    <div id="result-100" class="result"></div>
+</div>
+
+
+</div>
+
+<script>
+let score = 0;
+let answered = new Set();
+
+function checkAnswer(qnum, selected, correct, btn) {
+    const result = document.getElementById("result-" + qnum);
+    const buttons = btn.parentElement.querySelectorAll(".option");
+
+    if(answered.has(qnum)) return;
+
+    answered.add(qnum);
+
+    buttons.forEach(b => b.disabled = true);
+
+    if(selected === correct) {
+        btn.classList.add("correct");
+        result.innerHTML = "✅ Chính xác!";
+        score++;
+    } else {
+        btn.classList.add("wrong");
+        result.innerHTML = "❌ Sai! Đáp án đúng là: " + correct;
+
+        buttons.forEach(b => {
+            if(b.innerText.trim().startsWith(correct)) {
+                b.classList.add("correct");
+            }
+        });
+    }
+
+    document.getElementById("score").innerText = score;
+}
+</script>
+
+</body>
+</html>
